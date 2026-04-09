@@ -137,7 +137,7 @@ Through this project, I learned:
 
 ## Author
 
-**Pawan Yadav**  
+**Pawan Yadav & Aditya Pardeshi**  
 VIT Pune, ENTC
 
 ---
